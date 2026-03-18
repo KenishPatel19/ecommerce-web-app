@@ -1,0 +1,114 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: 2px solid transparent;
+  outline: none;
+  white-space: nowrap;
+  font-family: inherit;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  // Variants
+  &--primary {
+    background: #ff6b35;
+    color: #fff;
+    border-color: #ff6b35;
+
+    &:hover:not(:disabled) {
+      background: #e55a25;
+      border-color: #e55a25;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(255, 107, 53, 0.4);
+    }
+  }
+
+  &--secondary {
+    background: #2d3748;
+    color: #fff;
+    border-color: #2d3748;
+
+    &:hover:not(:disabled) {
+      background: #1a202c;
+      border-color: #1a202c;
+    }
+  }
+
+  &--outline {
+    background: transparent;
+    color: #ff6b35;
+    border-color: #ff6b35;
+
+    &:hover:not(:disabled) {
+      background: #ff6b35;
+      color: #fff;
+    }
+  }
+
+  &--ghost {
+    background: transparent;
+    color: var(--text-primary);
+    border-color: transparent;
+
+    &:hover:not(:disabled) {
+      background: var(--bg-tertiary);
+    }
+  }
+
+  &--danger {
+    background: #fc8181;
+    color: #fff;
+    border-color: #fc8181;
+
+    &:hover:not(:disabled) {
+      background: #f56565;
+      border-color: #f56565;
+    }
+  }
+
+  // Sizes
+  &--sm {
+    padding: 0.375rem 0.875rem;
+    font-size: 0.8125rem;
+  }
+
+  &--md {
+    padding: 0.625rem 1.25rem;
+    font-size: 0.9375rem;
+  }
+
+  &--lg {
+    padding: 0.875rem 1.75rem;
+    font-size: 1rem;
+  }
+
+  &--full {
+    width: 100%;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+  }
+
+  &__spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+  }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

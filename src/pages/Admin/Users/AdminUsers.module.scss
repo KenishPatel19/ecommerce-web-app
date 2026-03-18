@@ -1,0 +1,75 @@
+.admin_users {
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+  }
+
+  &__table {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    overflow-x: auto;
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+
+      th {
+        text-align: left;
+        padding: 0.875rem 1rem;
+        font-size: 0.8125rem;
+        font-weight: 700;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        background: var(--bg-secondary);
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      td {
+        padding: 0.875rem 1rem;
+        font-size: 0.9375rem;
+        color: var(--text-secondary);
+        border-bottom: 1px solid var(--border-color);
+        vertical-align: middle;
+      }
+
+      tr:last-child td { border-bottom: none; }
+      tr:hover td { background: var(--bg-secondary); }
+    }
+  }
+}
+
+.user {
+  &__cell {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 2px solid var(--border-color);
+    }
+
+    span {
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+  }
+}
+
+.role {
+  padding: 0.2rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: capitalize;
+
+  &--admin { background: rgba(255, 107, 53, 0.15); color: #ff6b35; }
+  &--user { background: rgba(66, 153, 225, 0.15); color: #4299e1; }
+}

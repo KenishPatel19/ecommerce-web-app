@@ -1,0 +1,86 @@
+.admin_orders {
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+  }
+
+  &__table {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    overflow-x: auto;
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+
+      th {
+        text-align: left;
+        padding: 0.875rem 1rem;
+        font-size: 0.8125rem;
+        font-weight: 700;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        background: var(--bg-secondary);
+        border-bottom: 1px solid var(--border-color);
+        white-space: nowrap;
+      }
+
+      td {
+        padding: 0.875rem 1rem;
+        font-size: 0.9375rem;
+        color: var(--text-secondary);
+        border-bottom: 1px solid var(--border-color);
+        vertical-align: middle;
+        white-space: nowrap;
+      }
+
+      tr:last-child td { border-bottom: none; }
+      tr:hover td { background: var(--bg-secondary); }
+    }
+  }
+}
+
+.order__id {
+  font-weight: 700;
+  color: var(--text-primary) !important;
+  font-family: monospace;
+}
+
+.status {
+  padding: 0.2rem 0.625rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: capitalize;
+
+  &__select {
+    padding: 0.375rem 0.625rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: var(--input-bg);
+    color: var(--text-primary);
+    font-size: 0.8125rem;
+    cursor: pointer;
+    outline: none;
+    font-family: inherit;
+
+    &:focus { border-color: #ff6b35; }
+  }
+}
+
+.payment {
+  padding: 0.2rem 0.625rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: capitalize;
+
+  &--paid { background: rgba(72, 187, 120, 0.15); color: #48bb78; }
+  &--pending { background: rgba(246, 201, 14, 0.15); color: #d4a017; }
+  &--failed { background: rgba(252, 129, 129, 0.15); color: #fc8181; }
+}
